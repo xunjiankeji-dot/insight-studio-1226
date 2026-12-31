@@ -1,3 +1,5 @@
 # Insight Studio
 
-此仓库用于托管加密报告。访问码由报告所有者单独提供。
+[打开合作洞察看板](https://xunjiankeji-dot.github.io/insight-studio-1226/)
+
+本链接可直接查看，无需登录。
